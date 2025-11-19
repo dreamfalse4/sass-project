@@ -1,0 +1,42 @@
+.costumer-card {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-bottom: 50px;
+  img {
+    width: 400px;
+    margin-bottom: 40px;
+  }
+
+
+}
+
+.section-2 {
+  background-color: rgb(226, 166, 106);
+  margin: 50px;
+  text-align: center;
+  font-family: Arial, Helvetica, sans-serif;
+    h1{
+
+    padding: 50px;
+    color: white;
+
+  }
+  p{
+    color: white;
+
+
+  }
+}
+
+.sec2-div1,  .sec2-div2, .sec2-div3{
+  position: relative;
+  top: 150px;
+  p{
+
+    color: black;
+    margin-top: 20px
+  }
+
+}
+
